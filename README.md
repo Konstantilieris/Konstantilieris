@@ -1,6 +1,6 @@
 <!-- Profile README — Konstantilieris -->
 <p align="center">
-  <img src="https://github.com/Konstantilieris/Konstantilieris/blob/main/profile.jpg" width="400" height="240" alt="Profile" />
+  <img src="https://github.com/Konstantilieris/Konstantilieris/blob/main/profile.jpg" width="800" height="340" alt="Profile" />
 </p>
 
 <h1 align="center">Konstantilieris — Full-Stack TypeScript Engineer</h1>
